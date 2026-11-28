@@ -1,67 +1,105 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Shrinidhi Malli</h1>
+<h3 align="center">Human.exe | Curiosity > Convention</h3>
 
-<img src="./archive-cover.svg" alt="Engineering Archive — Shrinidhi, systems that make complex signals inspectable" width="100%">
+<p align="center">
+  <a href="https://komarev.com/ghpvc/?username=Shrinidhi53">
+    <img src="https://komarev.com/ghpvc/?username=Shrinidhi53&label=Profile%20views&color=00FFFF&style=flat-square" alt="Shrinidhi53's profile views" />
+  </a>
+</p>
 
-# SHRINIDHI
+<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Banner" width="100%" />
 
-### SYSTEMS THAT MAKE COMPLEX SIGNALS INSPECTABLE.
+## 📌 About Me
+- 🎓 Final-year B.Tech student specializing in Artificial Intelligence & Data Science.
+- 🧠 Interested in building intelligent solutions through AI, Machine Learning & Data Science.
+- 📊 Passionate about uncovering insights through data analytics and business intelligence.
+- 🔐 Exploring application security and the intersection of AI and Cybersecurity.
+- 🚀 Always learning, building, and turning ideas into meaningful projects.
 
-**Artificial intelligence · data systems · application security**
 
-[GitHub](https://github.com/Shrinidhi53) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/shrinidhi-malli-81a5b2238/)
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://github.com/Shrinidhi53">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Shrinidhi53&cache_seconds=7200&layout=compact&theme=shades-of-purple&border_radius=10" alt="Shrinidhi53's GitHub Stats" />
+  </a>
+  <img src="https://streak-stats.demolab.com/?user=Shrinidhi53&theme=shades-of-purple&hide_border=true&cache_seconds=86400" alt="Shrinidhi53's GitHub Streak" width="49%" />
+</p>
+<p align="center">
+  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=Shrinidhi53&theme=shades-of-purple&radius=10" alt="Shrinidhi53's Activity Graph" />
+</p>
 
-</div>
 
----
+## 🛠️ Languages & Tools
 
-| FIELD NOTE / IDENTITY 01 | **CURIOUS BY DESIGN. PRECISE BY PRACTICE.**<br><br>Final-year B.Tech student in Artificial Intelligence &amp; Data Science. I work across applied AI, analytics, data engineering and application security—building tools that make patterns, pipelines and risks easier to examine. |
-|:--|:--|
+<h3 align="center">Programming Languages</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" />
 
-## 01 / Areas of exploration
+</p>
 
-| AREA / LENS | EXPLORATION |
-|:--|:--|
-| **01 / INTELLIGENCE**<br>Artificial intelligence | Machine learning and language-model techniques, explored through practical systems and evidence-led experimentation. |
-| **02 / INTERPRETATION**<br>Data &amp; analytics | Turning structured data into useful analysis, clear business intelligence and decisions people can interrogate. |
-| **03 / INFRASTRUCTURE**<br>Data engineering | Designing the movement from source to usable data: pipelines, orchestration, streaming and storage. |
-| **04 / RESILIENCE**<br>Application security | Examining software for risk and building defensive tools that make security signals easier to act on. |
+<h3 align="center">Frontend</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="40" />
 
-## 02 / Selected work
+</p>
 
-<sub>SEVEN REPOSITORIES &nbsp; / &nbsp; A RECORD OF THINGS BUILT AND EXPLORED</sub>
+<h3 align="center">Backend</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/palletsprojects_flask/palletsprojects_flask-ar21.svg" alt="Flask" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="Spring Boot" width="40" />
 
-| FILE / DOMAIN | PROJECT NOTE | DOCUMENTED STACK | REPOSITORY |
-|:--|:--|:--|:--|
-| **01 / CODE SECURITY** | **SentinelAI**<br>AI-powered code security analysis tool. | TypeScript · Node.js · Semgrep · Docker · Ollama* | [OPEN ↗](https://github.com/Shrinidhi53/SentinelAi) |
-| **02 / FINANCIAL INTELLIGENCE** | **FinSight Banking**<br>Banking and loan analytics dashboard. | PostgreSQL · Power BI · Power Query · DAX | [OPEN ↗](https://github.com/Shrinidhi53/FinSight-Banking-Dashboard) |
-| **03 / PUBLIC SIGNALS** | **Social Pulse**<br>AI-powered social listening and sentiment analysis platform. | Python · TypeScript · Ollama | [OPEN ↗](https://github.com/Shrinidhi53/Social-Pulse) |
-| **04 / DATA PIPELINES** | **BankPulse**<br>Data engineering pipeline. | Python · Kafka · Airflow · PostgreSQL · Docker | [OPEN ↗](https://github.com/Shrinidhi53/BankPulse) |
-| **05 / DEFENSIVE SECURITY** | **Ransomware Watchdog**<br>A security-focused project. | Python · Watchdog | [OPEN ↗](https://github.com/Shrinidhi53/Ransomware_Watchdog) |
-| **06 / EVENT SYSTEMS** | **Trace-notify-engine**<br>Real-time notification engine. | Java 21 · Spring Boot · Kafka · PostgreSQL · Docker | [OPEN ↗](https://github.com/Shrinidhi53/Trace-notify-engine) |
-| **07 / LEARNING ANALYTICS** | **Learnlytics**<br>Student performance analytics system. | Python · Flask · SQLite · MySQL | [OPEN ↗](https://github.com/Shrinidhi53/Learnlytics) |
+</p>
 
-<sub>* Ollama is optional in SentinelAI.</sub>
+<h3 align="center">Database</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" />
 
-## 03 / Technical index
+</p>
 
-| INDEX | TOOLKIT |
-|:--|:--|
-| **01 / BUILD** | Python · JavaScript · TypeScript |
-| **02 / MODEL** | Pandas · NumPy · Scikit-learn · LangChain · RAG · Ollama |
-| **03 / MEASURE** | SQL · PostgreSQL · Power BI |
-| **04 / PIPELINE** | Kafka · Airflow · Docker |
-| **05 / DEFEND** | Semgrep |
+<h3 align="center">DevOps & Cloud</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="40" />
 
----
+</p>
 
-<div align="center">
+<h3 align="center">Tools</h3>
+<p align="center">
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" />
 
-<sub>CONNECT / 04</sub>
+</p>
 
-### MAKE THE SIGNAL LEGIBLE. MAKE THE SYSTEM HOLD UP.
+<p align="center">
+  <a href="https://github.com/Shrinidhi53">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Shrinidhi53&langs_count=8&layout=compact&theme=shades-of-purple&border_radius=10" alt="Top Languages" />
+  </a>
+</p>
 
-[GitHub ↗](https://github.com/Shrinidhi53) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/shrinidhi-malli-81a5b2238/)
+## 🔗 Connect with Me
+<p align="center">
+  <a href="https://www.linkedin.com/in/shrinidhi-malli-81a5b2238/"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="Shrinidhi Malli's LinkedIn"/></a>&nbsp;&nbsp;
+  <a href="mailto:shrinidhimalli505@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="Shrinidhi Malli's Email"/></a>
+</p>
 
-<sub>SHRINIDHI &nbsp; / &nbsp; ENGINEERING ARCHIVE</sub>
+## 💬 Quote
+> Curious by nature, ambitious by choice, limitless by design
 
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
+</p>
+
