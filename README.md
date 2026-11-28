@@ -25,24 +25,93 @@
 
 ## 🚀 Featured Projects
 
-<p align="center">
-  <a href="https://github.com/Shrinidhi53/SentinelAi">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shrinidhi53&repo=SentinelAi&theme=shades-of-purple&hide_border=true&border_radius=10" />
-  </a>
-  <a href="https://github.com/Shrinidhi53/Trace-notify-engine">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shrinidhi53&repo=Trace-notify-engine&theme=shades-of-purple&hide_border=true&border_radius=10" />
-  </a>
-</p>
+## 🚀 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/Shrinidhi53/Social-Pulse">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shrinidhi53&repo=Social-Pulse&theme=shades-of-purple&hide_border=true&border_radius=10" />
-  </a>
-  <a href="https://github.com/Shrinidhi53/Skillswap">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shrinidhi53&repo=Skillswap&theme=shades-of-purple&hide_border=true&border_radius=10" />
-  </a>
+  <i>A selection of things I've built, explored, and brought to life.</i>
 </p>
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🛡️ SentinelAI</h3>
+
+<p><b>AI-Powered Security Analysis Platform</b></p>
+
+<p>A developer-focused security platform combining static code analysis, local LLM intelligence, Docker-based scanning, runtime validation, and unified security reporting.</p>
+
+<p>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI-8A2BE2?style=flat-square"/>
+</p>
+
+<a href="https://github.com/Shrinidhi53/SentinelAi"> ↗ Explore Repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>⚡ Trace Notify Engine</h3>
+
+<p><b>Real-Time Event-Driven Notification System</b></p>
+
+<p>A distributed notification engine featuring Apache Kafka, real-time WebSocket delivery, notification causality tracing, contract governance, and reliable event processing.</p>
+
+<p>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+</p>
+
+<a href="https://github.com/Shrinidhi53/Trace-notify-engine"> ↗ Explore Repository</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>📊 Social Pulse</h3>
+
+<p><b>AI-Powered Social Listening & PR Intelligence</b></p>
+
+<p>An evidence-first intelligence platform that transforms public conversations into actionable insights using multi-channel data ingestion, local LLM analysis, sentiment intelligence, and human-in-the-loop workflows.</p>
+
+<p>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
+</p>
+
+<a href="https://github.com/Shrinidhi53/Social-Pulse"> ↗ Explore Repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🤝 SkillSwap</h3>
+
+<p><b>Peer-to-Peer Skill Exchange Platform</b></p>
+
+<p>A project space focused on connecting people through knowledge sharing and collaborative skill development. Explore the repository for its implementation.</p>
+
+<p>
+<img src="https://img.shields.io/badge/Collaboration-8A2BE2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Skill_Sharing-00BCD4?style=flat-square"/>
+</p>
+
+<a href="https://github.com/Shrinidhi53/Skillswap"> ↗ Explore Repository</a>
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <i>Building ideas into experiences, one project at a time.</i>
+</p>
 
 ## 🛠️ Languages & Tools
 
