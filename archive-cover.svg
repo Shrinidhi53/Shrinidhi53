@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title description">
+  <title id="title">Engineering Archive — Shrinidhi</title>
+  <desc id="description">A charcoal engineering archive cover with an amber signal diagram, grid, and editorial typography.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#31322f" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#151614"/>
+      <stop offset="1" stop-color="#1b1c19"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" fill="url(#fade)"/>
+  <rect width="1200" height="420" fill="url(#grid)" opacity=".72"/>
+  <path d="M40 48H1160M40 372H1160" stroke="#56564f" stroke-width="1"/>
+  <text x="54" y="82" fill="#d58b45" font-family="monospace" font-size="13" letter-spacing="3">FIELD NOTES / 01</text>
+  <text x="1146" y="82" fill="#aaa99f" font-family="monospace" font-size="13" text-anchor="end" letter-spacing="2">ENGINEERING ARCHIVE</text>
+  <text x="52" y="211" fill="#f1f0e9" font-family="Arial, Helvetica, sans-serif" font-size="75" font-weight="700" letter-spacing="7">SHRINIDHI</text>
+  <text x="58" y="259" fill="#c6c5bc" font-family="monospace" font-size="15" letter-spacing="2">SYSTEMS THAT MAKE COMPLEX SIGNALS INSPECTABLE.</text>
+  <path d="M58 301H530" stroke="#d58b45" stroke-width="3"/>
+  <text x="58" y="340" fill="#a5a49a" font-family="monospace" font-size="12" letter-spacing="1.5">AI  /  DATA SYSTEMS  /  APPLICATION SECURITY</text>
+  <g transform="translate(790 112)">
+    <circle cx="170" cy="128" r="118" fill="none" stroke="#55564f" stroke-width="1"/>
+    <circle cx="170" cy="128" r="84" fill="none" stroke="#454640" stroke-width="1" stroke-dasharray="3 7"/>
+    <circle cx="170" cy="128" r="48" fill="none" stroke="#d58b45" stroke-width="1.5"/>
+    <path d="M52 128H288M170 10V246M87 45L253 211M87 211L253 45" stroke="#56564f" stroke-width="1"/>
+    <path d="M72 166L116 166L137 123L163 123L183 82L207 82L231 128L270 128" fill="none" stroke="#d58b45" stroke-width="2.5"/>
+    <path d="M52 252H288" stroke="#77776d" stroke-width="1"/>
+    <circle cx="72" cy="166" r="4" fill="#d58b45"/>
+    <circle cx="137" cy="123" r="4" fill="#d58b45"/>
+    <circle cx="183" cy="82" r="4" fill="#d58b45"/>
+    <circle cx="231" cy="128" r="4" fill="#d58b45"/>
+    <circle cx="270" cy="128" r="4" fill="#d58b45"/>
+    <text x="52" y="274" fill="#aaa99f" font-family="monospace" font-size="10" letter-spacing="1.4">OBSERVE / TRACE / BUILD</text>
+    <path d="M302 42h24M314 30v24M24 226h24M36 214v24" stroke="#aaa99f" stroke-width="1"/>
+  </g>
+  <text x="55" y="399" fill="#79796f" font-family="monospace" font-size="10" letter-spacing="2">AI &amp; DATA SCIENCE</text>
+  <text x="1146" y="399" fill="#79796f" font-family="monospace" font-size="10" text-anchor="end" letter-spacing="2">EXPERIMENT / ANALYZE / BUILD</text>
+</svg>
