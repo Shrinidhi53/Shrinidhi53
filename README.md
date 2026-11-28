@@ -2,8 +2,6 @@
 <h3 align="center">Human.exe | Curiosity > Convention</h3>
 
 
-<img src="C:\Users\Shrinidhi Malli\Desktop\Cozy Night Coding Journey.gif" alt="Banner" width="75%" />
-
 ## 📌 About Me
 - 🎓 Final-year B.Tech student specializing in Artificial Intelligence & Data Science.
 - 🧠 Interested in building intelligent solutions through AI, Machine Learning & Data Science.
@@ -26,14 +24,6 @@
   />
 </p>
 
-<!-- Activity Graph -->
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Shrinidhi53&theme=tokyo-night&hide_border=true&area=true"
-    width="95%"
-    alt="Shrinidhi's Activity Graph"
-  />
-</p>
 
 ## 🚀 Featured Projects
 
