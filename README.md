@@ -2,7 +2,7 @@
 <h3 align="center">Human.exe | Curiosity > Convention</h3>
 
 
-<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Banner" width="100%" />
+<img src="C:\Users\Shrinidhi Malli\Desktop\Cozy Night Coding Journey.gif" alt="Banner" width="75%" />
 
 ## 📌 About Me
 - 🎓 Final-year B.Tech student specializing in Artificial Intelligence & Data Science.
@@ -14,16 +14,26 @@
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
-  <a href="https://github.com/Shrinidhi53">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Shrinidhi53&cache_seconds=7200&layout=compact&theme=shades-of-purple&border_radius=10" alt="Shrinidhi53's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=Shrinidhi53&theme=shades-of-purple&hide_border=true&cache_seconds=86400" alt="Shrinidhi53's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=Shrinidhi53&theme=shades-of-purple&radius=10" alt="Shrinidhi53's Activity Graph" />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=Shrinidhi53&show_icons=true&theme=tokyonight&hide_border=true"
+    height="180"
+    alt="Shrinidhi's GitHub Stats"
+  />
+  <img
+    src="https://streak-stats.demolab.com/?user=Shrinidhi53&theme=tokyonight&hide_border=true"
+    height="180"
+    alt="Shrinidhi's GitHub Streak"
+  />
 </p>
 
-## 🚀 Featured Projects
+<!-- Activity Graph -->
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Shrinidhi53&theme=tokyo-night&hide_border=true&area=true"
+    width="95%"
+    alt="Shrinidhi's Activity Graph"
+  />
+</p>
 
 ## 🚀 Featured Projects
 
