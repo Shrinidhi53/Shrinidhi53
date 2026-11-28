@@ -23,6 +23,26 @@
   <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=Shrinidhi53&theme=shades-of-purple&radius=10" alt="Shrinidhi53's Activity Graph" />
 </p>
 
+## 🚀 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/Shrinidhi53/SentinelAi">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shrinidhi53&repo=SentinelAi&theme=shades-of-purple&hide_border=true&border_radius=10" />
+  </a>
+  <a href="https://github.com/Shrinidhi53/Trace-notify-engine">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shrinidhi53&repo=Trace-notify-engine&theme=shades-of-purple&hide_border=true&border_radius=10" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Shrinidhi53/Social-Pulse">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shrinidhi53&repo=Social-Pulse&theme=shades-of-purple&hide_border=true&border_radius=10" />
+  </a>
+  <a href="https://github.com/Shrinidhi53/Skillswap">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shrinidhi53&repo=Skillswap&theme=shades-of-purple&hide_border=true&border_radius=10" />
+  </a>
+</p>
+
 
 ## 🛠️ Languages & Tools
 
@@ -97,4 +117,4 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
 </p>
-i want profile view to be removed.i want all the skills to be in one line,not one below the other
+
